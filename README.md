@@ -37,7 +37,7 @@ N-Queens/
 
 ▶️ How to Run the Program
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/n-queens-java.git
+git clone https://github.com/Gayatri-chippawar/Nqueens_Problem
 cd n-queens-java
 
 2️⃣ Compile the Java File
